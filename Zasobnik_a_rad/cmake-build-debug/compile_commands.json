@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/andre/CLionProjects/Zasobnik_a_rad/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.3\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu99 -fdiagnostics-color=always -o CMakeFiles\\Zasobnik_a_rad.dir\\main.c.obj -c C:\\Users\\andre\\CLionProjects\\Zasobnik_a_rad\\main.c",
+  "file": "C:/Users/andre/CLionProjects/Zasobnik_a_rad/main.c",
+  "output": "C:/Users/andre/CLionProjects/Zasobnik_a_rad/cmake-build-debug/CMakeFiles/Zasobnik_a_rad.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/andre/CLionProjects/Zasobnik_a_rad/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.3\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu99 -fdiagnostics-color=always -o CMakeFiles\\Zasobnik_a_rad.dir\\zasobnik_a_rad.c.obj -c C:\\Users\\andre\\CLionProjects\\Zasobnik_a_rad\\zasobnik_a_rad.c",
+  "file": "C:/Users/andre/CLionProjects/Zasobnik_a_rad/zasobnik_a_rad.c",
+  "output": "C:/Users/andre/CLionProjects/Zasobnik_a_rad/cmake-build-debug/CMakeFiles/Zasobnik_a_rad.dir/zasobnik_a_rad.c.obj"
+}
+]

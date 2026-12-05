@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/andre/CLionProjects/Osem_dam/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.3\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu99 -fdiagnostics-color=always -o CMakeFiles\\Osem_dam.dir\\main.c.obj -c C:\\Users\\andre\\CLionProjects\\Osem_dam\\main.c",
+  "file": "C:/Users/andre/CLionProjects/Osem_dam/main.c",
+  "output": "C:/Users/andre/CLionProjects/Osem_dam/cmake-build-debug/CMakeFiles/Osem_dam.dir/main.c.obj"
+},
+{
+  "directory": "C:/Users/andre/CLionProjects/Osem_dam/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.3\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu99 -fdiagnostics-color=always -o CMakeFiles\\Osem_dam.dir\\damy.c.obj -c C:\\Users\\andre\\CLionProjects\\Osem_dam\\damy.c",
+  "file": "C:/Users/andre/CLionProjects/Osem_dam/damy.c",
+  "output": "C:/Users/andre/CLionProjects/Osem_dam/cmake-build-debug/CMakeFiles/Osem_dam.dir/damy.c.obj"
+}
+]

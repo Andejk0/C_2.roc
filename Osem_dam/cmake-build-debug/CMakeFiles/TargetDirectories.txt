@@ -1,0 +1,3 @@
+C:/Users/andre/CLionProjects/Osem_dam/cmake-build-debug/CMakeFiles/Osem_dam.dir
+C:/Users/andre/CLionProjects/Osem_dam/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/andre/CLionProjects/Osem_dam/cmake-build-debug/CMakeFiles/rebuild_cache.dir

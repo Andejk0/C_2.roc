@@ -1,0 +1,3 @@
+C:/Users/andre/CLionProjects/Zasobnik_a_rad/cmake-build-debug/CMakeFiles/Zasobnik_a_rad.dir
+C:/Users/andre/CLionProjects/Zasobnik_a_rad/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/andre/CLionProjects/Zasobnik_a_rad/cmake-build-debug/CMakeFiles/rebuild_cache.dir

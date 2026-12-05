@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/andre/CLionProjects/Vigenèrova šifra/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.3\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu99 -fdiagnostics-color=always -o CMakeFiles\\Vigenere.dir\\main.c.obj -c \"C:\\Users\\andre\\CLionProjects\\Vigenèrova šifra\\main.c\"",
+  "file": "C:/Users/andre/CLionProjects/Vigenèrova šifra/main.c",
+  "output": "C:/Users/andre/CLionProjects/Vigenèrova šifra/cmake-build-debug/CMakeFiles/Vigenere.dir/main.c.obj"
+}
+]
