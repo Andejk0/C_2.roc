@@ -1,8 +1,0 @@
-[
-{
-  "directory": "C:/Users/andre/CLionProjects/Caesar/cmake-build-debug",
-  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.0.3\\bin\\mingw\\bin\\gcc.exe\" -g -std=gnu99 -fdiagnostics-color=always -o CMakeFiles\\Caesar.dir\\main.c.obj -c C:\\Users\\andre\\CLionProjects\\Caesar\\main.c",
-  "file": "C:/Users/andre/CLionProjects/Caesar/main.c",
-  "output": "C:/Users/andre/CLionProjects/Caesar/cmake-build-debug/CMakeFiles/Caesar.dir/main.c.obj"
-}
-]
